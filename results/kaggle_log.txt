@@ -1,0 +1,381 @@
+samples: 1200 features: 54 missing values: 6364
+class counts: {'NSR': np.int64(300), 'ARR': np.int64(300), 'AFF': np.int64(300), 'CHF': np.int64(300)}
+DT on RECORD column ONLY, 5-fold CV accuracy: 0.8500
+[CV] 54 features, no PCA          DT   acc 96.67 ± 0.77  macroF1 96.66 ± 0.77
+[CV] 54 features, no PCA          RF   acc 98.92 ± 0.64  macroF1 98.92 ± 0.64
+[CV] 54 features, no PCA          NB   acc 88.90 ± 2.20  macroF1 89.08 ± 2.15
+python.exe : .venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: 
+The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use 
+`CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+At line:1 char:464
++ ... \revision"; & .\.venv\Scripts\python.exe -u 01_kaggle_experiments.py  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (<local>...bability=True)`:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+[CV] 54 features, no PCA          SVM  acc 98.40 ± 0.73  macroF1 98.40 ± 0.73
+[CV] 54 features, no PCA          CNN  acc 98.17 ± 1.01  macroF1 98.17 ± 1.01
+[CV] 54 features + PCA(10)        DT   acc 91.97 ± 1.55  macroF1 91.99 ± 1.51
+[CV] 54 features + PCA(10)        RF   acc 96.87 ± 0.91  macroF1 96.87 ± 0.91
+[CV] 54 features + PCA(10)        NB   acc 86.57 ± 2.51  macroF1 86.61 ± 2.49
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+[CV] 54 features + PCA(10)        SVM  acc 97.45 ± 0.94  macroF1 97.45 ± 0.95
+[CV] 54 features + PCA(10)        CNN  acc 96.95 ± 1.35  macroF1 96.95 ± 1.36
+[CV] LEAKY: + RECORD, PCA(10)     DT   acc 91.78 ± 1.94  macroF1 91.77 ± 1.96
+[CV] LEAKY: + RECORD, PCA(10)     RF   acc 96.20 ± 1.29  macroF1 96.21 ± 1.28
+[CV] LEAKY: + RECORD, PCA(10)     NB   acc 85.88 ± 2.45  macroF1 85.86 ± 2.47
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+[CV] LEAKY: + RECORD, PCA(10)     SVM  acc 95.85 ± 1.13  macroF1 95.84 ± 1.13
+[HO] 60:40 DT   419/480 acc 0.8729
+[HO] 60:40 RF   462/480 acc 0.9625
+[HO] 60:40 NB   416/480 acc 0.8667
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+[HO] 60:40 SVM  464/480 acc 0.9667
+[HO] 60:40 CNN  464/480 acc 0.9667
+[HO] 70:30 DT   312/360 acc 0.8667
+[HO] 70:30 RF   347/360 acc 0.9639
+[HO] 70:30 NB   308/360 acc 0.8556
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+[HO] 70:30 SVM  349/360 acc 0.9694
+[HO] 70:30 CNN  335/360 acc 0.9306
+[HO] 80:20 DT   217/240 acc 0.9042
+[HO] 80:20 RF   230/240 acc 0.9583
+[HO] 80:20 NB   210/240 acc 0.8750
+.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The 
+`probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), 
+ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+[HO] 80:20 SVM  234/240 acc 0.9750
+[HO] 80:20 CNN  235/240 acc 0.9792
+                  config model     accuracy balanced_accuracy macro_precision macro_recall     macro_f1 macro_auc_ovr AFF_recall(Se) CHF_recall(Se)
+     54 features, no PCA    DT 96.67 ± 0.77      96.67 ± 0.77    96.70 ± 0.77 96.67 ± 0.77 96.66 ± 0.77  97.78 ± 0.51   93.13 ± 2.32   93.87 ± 2.53
+     54 features, no PCA    RF 98.92 ± 0.64      98.92 ± 0.64    98.94 ± 0.62 98.92 ± 0.64 98.92 ± 0.64  99.96 ± 0.03   97.27 ± 2.03   98.40 ± 1.40
+     54 features, no PCA    NB 88.90 ± 2.20      88.90 ± 2.20    89.98 ± 1.94 88.90 ± 2.20 89.08 ± 2.15  97.71 ± 0.72   88.93 ± 4.11   80.13 ± 6.01
+     54 features, no PCA   SVM 98.40 ± 0.73      98.40 ± 0.73    98.44 ± 0.72 98.40 ± 0.73 98.40 ± 0.73  99.90 ± 0.08   95.40 ± 2.32   98.80 ± 1.56
+     54 features, no PCA   CNN 98.17 ± 1.01      98.17 ± 1.01    98.21 ± 0.99 98.17 ± 1.01 98.17 ± 1.01  99.85 ± 0.12   95.80 ± 2.73   97.27 ± 3.08
+   54 features + PCA(10)    DT 91.97 ± 1.55      91.97 ± 1.55    92.17 ± 1.47 91.97 ± 1.55 91.99 ± 1.51  94.64 ± 1.03   86.87 ± 4.37   87.47 ± 4.59
+   54 features + PCA(10)    RF 96.87 ± 0.91      96.87 ± 0.91    96.93 ± 0.88 96.87 ± 0.91 96.87 ± 0.91  99.65 ± 0.19   95.13 ± 2.92   93.87 ± 2.75
+   54 features + PCA(10)    NB 86.57 ± 2.51      86.57 ± 2.51    87.03 ± 2.30 86.57 ± 2.51 86.61 ± 2.49  96.28 ± 1.07   87.27 ± 4.76   77.27 ± 6.12
+   54 features + PCA(10)   SVM 97.45 ± 0.94      97.45 ± 0.94    97.51 ± 0.91 97.45 ± 0.94 97.45 ± 0.95  99.70 ± 0.16   93.33 ± 3.47   97.00 ± 2.20
+   54 features + PCA(10)   CNN 96.95 ± 1.35      96.95 ± 1.35    97.03 ± 1.32 96.95 ± 1.35 96.95 ± 1.36  99.64 ± 0.29   93.73 ± 3.74   94.87 ± 4.02
+LEAKY: + RECORD, PCA(10)    DT 91.78 ± 1.94      91.78 ± 1.94    91.94 ± 1.89 91.78 ± 1.94 91.77 ± 1.96  94.52 ± 1.29   86.67 ± 6.25   86.33 ± 4.54
+LEAKY: + RECORD, PCA(10)    RF 96.20 ± 1.29      96.20 ± 1.29    96.30 ± 1.22 96.20 ± 1.29 96.21 ± 1.28  99.63 ± 0.19   94.60 ± 3.83   92.73 ± 3.11
+LEAKY: + RECORD, PCA(10)    NB 85.88 ± 2.45      85.88 ± 2.45    86.28 ± 2.39 85.88 ± 2.45 85.86 ± 2.47  96.60 ± 1.07   85.93 ± 5.05   79.93 ± 5.72
+LEAKY: + RECORD, PCA(10)   SVM 95.85 ± 1.13      95.85 ± 1.13    95.89 ± 1.12 95.85 ± 1.13 95.84 ± 1.13  99.47 ± 0.25   91.40 ± 3.59   92.33 ± 2.68
+split model  n_test  n_correct  accuracy  macro_precision  macro_recall  macro_f1  macro_auc_ovr
+60:40    DT     480        419     87.29            87.49         87.29     87.37          91.53
+60:40    RF     480        462     96.25            96.24         96.25     96.25          99.55
+60:40    NB     480        416     86.67            86.69         86.67     86.62          95.80
+60:40   SVM     480        464     96.67            96.66         96.67     96.66          99.55
+60:40   CNN     480        464     96.67            96.70         96.67     96.66          99.34
+70:30    DT     360        312     86.67            87.23         86.67     86.83          91.11
+70:30    RF     360        347     96.39            96.41         96.39     96.39          99.55
+70:30    NB     360        308     85.56            85.77         85.56     85.60          96.46
+70:30   SVM     360        349     96.94            96.97         96.94     96.94          99.58
+70:30   CNN     360        335     93.06            93.13         93.06     93.06          98.61
+80:20    DT     240        217     90.42            90.58         90.42     90.46          93.61
+80:20    RF     240        230     95.83            95.90         95.83     95.80          99.71
+80:20    NB     240        210     87.50            87.72         87.50     87.50          97.34
+80:20   SVM     240        234     97.50            97.53         97.50     97.50          99.74
+80:20   CNN     240        235     97.92            97.92         97.92     97.92          99.73

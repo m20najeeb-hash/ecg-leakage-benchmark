@@ -1,0 +1,41 @@
+﻿features built (3s): {'C1 A4 + RR (= A6)': 30, 'C2 A4 + RR + RRnorm': 35, 'C3 RR + RRnorm + morphology': 35, 'C4 A4 + RR + RRnorm + morphology': 61}
+fold 0: val records [np.int64(114), np.int64(118), np.int64(207), np.int64(208), np.int64(215)] classes [10302   219  1425   377]
+fold 1: val records [np.int64(106), np.int64(115), np.int64(201), np.int64(205), np.int64(230)] classes [9911  131  790   13]
+fold 2: val records [np.int64(101), np.int64(112), np.int64(124), np.int64(203)] classes [8454   38  491    6]
+fold 3: val records [np.int64(108), np.int64(116), np.int64(119), np.int64(209)] classes [8198  388  571    2]
+fold 4: val records [np.int64(109), np.int64(122), np.int64(220), np.int64(223)] classes [8959  167  511   16]
+[DS1-CV] C1 A4 + RR (= A6)                  RF leaf=2              macro-F1 0.4208 (40s)
+[DS1-CV] C1 A4 + RR (= A6)                  RF leaf=10             macro-F1 0.4248 (39s)
+[DS1-CV] C1 A4 + RR (= A6)                  HGB lr=0.05 depth=None macro-F1 0.4123 (12s)
+[DS1-CV] C1 A4 + RR (= A6)                  HGB lr=0.1 depth=6     macro-F1 0.4292 (6s)
+[DS1-CV] C1 A4 + RR (= A6)                  SVM C=1 gamma=scale    macro-F1 0.3923 (120s)
+[DS1-CV] C1 A4 + RR (= A6)                  SVM C=10 gamma=scale   macro-F1 0.3760 (63s)
+[DS1-CV] C1 A4 + RR (= A6)                  SVM C=1 gamma=0.01     macro-F1 0.4174 (184s)
+[DS1-CV] C1 A4 + RR (= A6)                  SVM C=10 gamma=0.01    macro-F1 0.3931 (92s)
+[DS1-CV] C2 A4 + RR + RRnorm                RF leaf=2              macro-F1 0.4113 (39s)
+[DS1-CV] C2 A4 + RR + RRnorm                RF leaf=10             macro-F1 0.4669 (39s)
+[DS1-CV] C2 A4 + RR + RRnorm                HGB lr=0.05 depth=None macro-F1 0.4588 (12s)
+[DS1-CV] C2 A4 + RR + RRnorm                HGB lr=0.1 depth=6     macro-F1 0.4421 (8s)
+[DS1-CV] C2 A4 + RR + RRnorm                SVM C=1 gamma=scale    macro-F1 0.4103 (98s)
+[DS1-CV] C2 A4 + RR + RRnorm                SVM C=10 gamma=scale   macro-F1 0.3845 (50s)
+[DS1-CV] C2 A4 + RR + RRnorm                SVM C=1 gamma=0.01     macro-F1 0.4202 (144s)
+[DS1-CV] C2 A4 + RR + RRnorm                SVM C=10 gamma=0.01    macro-F1 0.4066 (70s)
+[DS1-CV] C3 RR + RRnorm + morphology        RF leaf=2              macro-F1 0.4717 (32s)
+[DS1-CV] C3 RR + RRnorm + morphology        RF leaf=10             macro-F1 0.4988 (31s)
+[DS1-CV] C3 RR + RRnorm + morphology        HGB lr=0.05 depth=None macro-F1 0.5168 (10s)
+[DS1-CV] C3 RR + RRnorm + morphology        HGB lr=0.1 depth=6     macro-F1 0.5323 (6s)
+[DS1-CV] C3 RR + RRnorm + morphology        SVM C=1 gamma=scale    macro-F1 0.5344 (55s)
+[DS1-CV] C3 RR + RRnorm + morphology        SVM C=10 gamma=scale   macro-F1 0.5511 (34s)
+[DS1-CV] C3 RR + RRnorm + morphology        SVM C=1 gamma=0.01     macro-F1 0.5208 (71s)
+[DS1-CV] C3 RR + RRnorm + morphology        SVM C=10 gamma=0.01    macro-F1 0.5490 (35s)
+[DS1-CV] C4 A4 + RR + RRnorm + morphology   RF leaf=2              macro-F1 0.4591 (46s)
+[DS1-CV] C4 A4 + RR + RRnorm + morphology   RF leaf=10             macro-F1 0.4969 (46s)
+[DS1-CV] C4 A4 + RR + RRnorm + morphology   HGB lr=0.05 depth=None macro-F1 0.5266 (13s)
+[DS1-CV] C4 A4 + RR + RRnorm + morphology   HGB lr=0.1 depth=6     macro-F1 0.5418 (8s)
+[DS1-CV] C4 A4 + RR + RRnorm + morphology   SVM C=1 gamma=scale    macro-F1 0.4983 (102s)
+[DS1-CV] C4 A4 + RR + RRnorm + morphology   SVM C=10 gamma=scale   macro-F1 0.5002 (53s)
+[DS1-CV] C4 A4 + RR + RRnorm + morphology   SVM C=1 gamma=0.01     macro-F1 0.5072 (89s)
+[DS1-CV] C4 A4 + RR + RRnorm + morphology   SVM C=10 gamma=0.01    macro-F1 0.5258 (47s)
+selected: C3 RR + RRnorm + morphology | SVM C=10 gamma=scale; DS1-CV macro-F1 0.5511; with class weights (np.int64(1), np.int64(8), np.int64(1), np.int64(4)): 0.5779
+[DS2] unweighted: acc 0.9301 macroF1 0.5224 S-Se 0.229 S+P 0.361 V-Se 0.954 V+P 0.758 F-Se 0.000
+[DS2] class-weighted: acc 0.8991 macroF1 0.5175 S-Se 0.340 S+P 0.237 V-Se 0.920 V+P 0.767 F-Se 0.010

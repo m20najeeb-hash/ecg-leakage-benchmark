@@ -1,0 +1,85 @@
+﻿DS1 train records: [np.int64(101), np.int64(106), np.int64(108), np.int64(109), np.int64(112), np.int64(114), np.int64(115), np.int64(116), np.int64(118), np.int64(119), np.int64(122), np.int64(124), np.int64(201), np.int64(203), np.int64(205), np.int64(207), np.int64(208), np.int64(209), np.int64(215), np.int64(220), np.int64(223), np.int64(230)]
+DS2 test  records: [np.int64(100), np.int64(103), np.int64(105), np.int64(111), np.int64(113), np.int64(117), np.int64(121), np.int64(123), np.int64(200), np.int64(202), np.int64(210), np.int64(212), np.int64(213), np.int64(214), np.int64(219), np.int64(221), np.int64(222), np.int64(228), np.int64(231), np.int64(232), np.int64(233), np.int64(234)]
+train beats per class: {'N': np.int64(45824), 'S': np.int64(943), 'V': np.int64(3788), 'F': np.int64(414)}
+test  beats per class: {'N': np.int64(44218), 'S': np.int64(1836), 'V': np.int64(3219), 'F': np.int64(388)}
+[P1] A1 raw samples                   DT   acc 0.7699 macroF1 0.3859 S-Se 0.130 V-Se 0.753 (5s)
+[P1] A1 raw samples                   RF   acc 0.9229 macroF1 0.4331 S-Se 0.000 V-Se 0.809 (14s)
+[P1] A1 raw samples                   NB   acc 0.2182 macroF1 0.2332 S-Se 0.486 V-Se 0.584 (1s)
+[P1] A1 raw samples                   SVM  acc 0.6368 macroF1 0.3656 S-Se 0.165 V-Se 0.797 (74s)
+[P1] A2 DWT stats (no denoise)        DT   acc 0.6764 macroF1 0.3312 S-Se 0.254 V-Se 0.702 (1s)
+[P1] A2 DWT stats (no denoise)        RF   acc 0.9207 macroF1 0.4217 S-Se 0.001 V-Se 0.722 (10s)
+[P1] A2 DWT stats (no denoise)        NB   acc 0.5270 macroF1 0.2330 S-Se 0.010 V-Se 0.857 (0s)
+[P1] A2 DWT stats (no denoise)        SVM  acc 0.5936 macroF1 0.3259 S-Se 0.234 V-Se 0.815 (69s)
+[P1] A3 DWT stats + denoise           DT   acc 0.6964 macroF1 0.3069 S-Se 0.044 V-Se 0.572 (1s)
+[P1] A3 DWT stats + denoise           RF   acc 0.9182 macroF1 0.4184 S-Se 0.001 V-Se 0.733 (10s)
+[P1] A3 DWT stats + denoise           NB   acc 0.5426 macroF1 0.2390 S-Se 0.010 V-Se 0.847 (0s)
+[P1] A3 DWT stats + denoise           SVM  acc 0.5461 macroF1 0.3133 S-Se 0.204 V-Se 0.823 (67s)
+[P1] A4 + cumulants + bicoherence     DT   acc 0.6874 macroF1 0.3046 S-Se 0.064 V-Se 0.617 (2s)
+[P1] A4 + cumulants + bicoherence     RF   acc 0.8987 macroF1 0.3963 S-Se 0.002 V-Se 0.693 (12s)
+[P1] A4 + cumulants + bicoherence     NB   acc 0.5716 macroF1 0.2564 S-Se 0.016 V-Se 0.869 (0s)
+[P1] A4 + cumulants + bicoherence     SVM  acc 0.5337 macroF1 0.2967 S-Se 0.268 V-Se 0.770 (68s)
+[P1] A5 A4 + PCA(95%)                 DT   acc 0.6508 macroF1 0.2682 S-Se 0.069 V-Se 0.447 (2s)
+[P1] A5 A4 + PCA(95%)                 RF   acc 0.8756 macroF1 0.3445 S-Se 0.001 V-Se 0.500 (8s)
+[P1] A5 A4 + PCA(95%)                 NB   acc 0.8730 macroF1 0.3262 S-Se 0.000 V-Se 0.310 (0s)
+[P1] A5 A4 + PCA(95%)                 SVM  acc 0.5528 macroF1 0.2778 S-Se 0.158 V-Se 0.671 (68s)
+[P1] A6 A4 + RR intervals             DT   acc 0.7021 macroF1 0.3949 S-Se 0.270 V-Se 0.691 (3s)
+[P1] A6 A4 + RR intervals             RF   acc 0.9271 macroF1 0.4752 S-Se 0.006 V-Se 0.897 (12s)
+[P1] A6 A4 + RR intervals             NB   acc 0.7011 macroF1 0.3389 S-Se 0.168 V-Se 0.870 (0s)
+[P1] A6 A4 + RR intervals             SVM  acc 0.7647 macroF1 0.4421 S-Se 0.424 V-Se 0.879 (35s)
+  [P1 inter-patient DS1->DS2] CNN-feat (submitted CNN on A5) seed 42: acc 0.4905 macroF1 0.2556 (89s)
+  [P1 inter-patient DS1->DS2] CNN-feat (submitted CNN on A5) seed 43: acc 0.5421 macroF1 0.2748 (66s)
+  [P1 inter-patient DS1->DS2] CNN-feat (submitted CNN on A5) seed 44: acc 0.5198 macroF1 0.2833 (74s)
+  [P1 inter-patient DS1->DS2] CNN-raw (denoised beats) seed 42: acc 0.6481 macroF1 0.3952 (444s)
+  [P1 inter-patient DS1->DS2] CNN-raw (denoised beats) seed 43: acc 0.7282 macroF1 0.4435 (386s)
+  [P1 inter-patient DS1->DS2] CNN-raw (denoised beats) seed 44: acc 0.7633 macroF1 0.4289 (303s)
+  [P1 inter-patient DS1->DS2] CNN-raw + RR seed 42: acc 0.7901 macroF1 0.4648 (401s)
+  [P1 inter-patient DS1->DS2] CNN-raw + RR seed 43: acc 0.7442 macroF1 0.4855 (283s)
+  [P1 inter-patient DS1->DS2] CNN-raw + RR seed 44: acc 0.7460 macroF1 0.4621 (370s)
+[P0] A4 DT   acc 0.9465 macroF1 0.7653
+[P0] A4 RF   acc 0.9783 macroF1 0.8723
+[P0] A4 NB   acc 0.5019 macroF1 0.3495
+[P0] A4 SVM  acc 0.9196 macroF1 0.7668
+  [P0 intra-patient random 80:20] CNN-feat (submitted CNN on A5) seed 42: acc 0.8482 macroF1 0.6323 (135s)
+  [P0 intra-patient random 80:20] CNN-feat (submitted CNN on A5) seed 43: acc 0.8975 macroF1 0.6883 (114s)
+  [P0 intra-patient random 80:20] CNN-feat (submitted CNN on A5) seed 44: acc 0.9002 macroF1 0.7144 (162s)
+  [P0 intra-patient random 80:20] CNN-raw (denoised beats) seed 42: acc 0.9258 macroF1 0.7806 (363s)
+  [P0 intra-patient random 80:20] CNN-raw (denoised beats) seed 43: acc 0.9402 macroF1 0.7841 (787s)
+  [P0 intra-patient random 80:20] CNN-raw (denoised beats) seed 44: acc 0.9529 macroF1 0.8186 (534s)
+  [P0 intra-patient random 80:20] CNN-raw + RR seed 42: acc 0.9432 macroF1 0.7634 (353s)
+  [P0 intra-patient random 80:20] CNN-raw + RR seed 43: acc 0.9748 macroF1 0.8487 (513s)
+  [P0 intra-patient random 80:20] CNN-raw + RR seed 44: acc 0.9726 macroF1 0.8637 (817s)
+                     protocol                       features model  n_test  accuracy  balanced_accuracy  macro_f1  N_recall(Se)  S_recall(Se)  S_precision(+P)  V_recall(Se)  V_precision(+P)  F_recall(Se)  F_precision(+P)  macro_auc_ovr  accuracy_sd  macro_f1_sd
+    P1 inter-patient DS1->DS2                 A1 raw samples    DT 49661.0     76.99              46.91     38.59         80.28         12.96             5.69         75.33            36.87         19.07             7.21          66.85          NaN          NaN
+    P1 inter-patient DS1->DS2                 A1 raw samples    RF 49661.0     92.29              44.86     43.31         97.75          0.00             0.00         80.93            71.61          0.77             9.68          82.16          NaN          NaN
+    P1 inter-patient DS1->DS2                 A1 raw samples    NB 49661.0     21.82              34.50     23.32         18.12         48.64             7.12         58.37            43.49         12.89             0.20            NaN          NaN          NaN
+    P1 inter-patient DS1->DS2                 A1 raw samples   SVM 49661.0     63.68              42.35     36.56         64.96         16.50             5.89         79.68            48.24          8.25             0.37          69.44          NaN          NaN
+    P1 inter-patient DS1->DS2      A2 DWT stats (no denoise)    DT 49661.0     67.64              42.11     33.12         69.77         25.38             9.79         70.18            25.59          3.09             0.36          65.11          NaN          NaN
+    P1 inter-patient DS1->DS2      A2 DWT stats (no denoise)    RF 49661.0     92.07              42.61     42.17         98.14          0.05            25.00         72.23            73.48          0.00             0.00          80.52          NaN          NaN
+    P1 inter-patient DS1->DS2      A2 DWT stats (no denoise)    NB 49661.0     52.70              35.10     23.30         52.90          1.03             0.46         85.71            13.99          0.77             0.21            NaN          NaN          NaN
+    P1 inter-patient DS1->DS2      A2 DWT stats (no denoise)   SVM 49661.0     59.36              41.54     32.59         59.76         23.37             5.39         81.48            34.08          1.55             0.10          70.12          NaN          NaN
+    P1 inter-patient DS1->DS2         A3 DWT stats + denoise    DT 49661.0     69.64              34.49     30.69         73.85          4.36             2.78         57.19            27.39          2.58             0.22          59.34          NaN          NaN
+    P1 inter-patient DS1->DS2         A3 DWT stats + denoise    RF 49661.0     91.82              42.80     41.84         97.78          0.11            40.00         73.31            69.86          0.00             0.00          74.46          NaN          NaN
+    P1 inter-patient DS1->DS2         A3 DWT stats + denoise    NB 49661.0     54.26              35.30     23.90         54.72          1.03             0.46         84.68            14.65          0.77             0.17            NaN          NaN          NaN
+    P1 inter-patient DS1->DS2         A3 DWT stats + denoise   SVM 49661.0     54.61              39.74     31.33         54.47         20.37             4.72         82.32            34.76          1.80             0.09          66.04          NaN          NaN
+    P1 inter-patient DS1->DS2   A4 + cumulants + bicoherence    DT 49661.0     68.74              36.10     30.46         72.40          6.43             2.92         61.70            25.05          3.87             0.47          59.96          NaN          NaN
+    P1 inter-patient DS1->DS2   A4 + cumulants + bicoherence    RF 49661.0     89.87              41.40     39.63         95.87          0.16           100.00         69.31            58.36          0.26             0.26          76.96          NaN          NaN
+    P1 inter-patient DS1->DS2   A4 + cumulants + bicoherence    NB 49661.0     57.16              36.75     25.64         57.80          1.58             0.64         86.86            17.82          0.77             0.12            NaN          NaN          NaN
+    P1 inter-patient DS1->DS2   A4 + cumulants + bicoherence   SVM 49661.0     53.37              39.76     29.67         53.20         26.80             7.33         76.98            26.61          2.06             0.10          67.09          NaN          NaN
+    P1 inter-patient DS1->DS2               A5 A4 + PCA(95%)    DT 49661.0     65.08              30.53     26.82         69.54          6.86             2.28         44.70            16.52          1.03             0.18          58.15          NaN          NaN
+    P1 inter-patient DS1->DS2               A5 A4 + PCA(95%)    RF 49661.0     87.56              36.19     34.45         94.69          0.05           100.00         50.02            39.98          0.00             0.00          72.79          NaN          NaN
+    P1 inter-patient DS1->DS2               A5 A4 + PCA(95%)    NB 49661.0     87.30              31.71     32.62         95.79          0.00             0.00         31.03            45.80          0.00             0.00            NaN          NaN          NaN
+    P1 inter-patient DS1->DS2               A5 A4 + PCA(95%)   SVM 49661.0     55.28              35.33     27.78         56.53         15.85             5.44         67.13            21.88          1.80             0.10          65.34          NaN          NaN
+    P1 inter-patient DS1->DS2           A6 A4 + RR intervals    DT 49661.0     70.21              56.63     39.49         72.19         27.02            17.80         69.06            37.51         58.25             3.05          73.30          NaN          NaN
+    P1 inter-patient DS1->DS2           A6 A4 + RR intervals    RF 49661.0     92.71              47.68     47.52         97.54          0.60             5.58         89.75            92.36          2.84             1.45          94.91          NaN          NaN
+    P1 inter-patient DS1->DS2           A6 A4 + RR intervals    NB 49661.0     70.11              44.11     33.89         71.70         16.78            11.76         86.95            25.33          1.03             0.13            NaN          NaN          NaN
+    P1 inter-patient DS1->DS2           A6 A4 + RR intervals   SVM 49661.0     76.47              52.26     44.21         77.71         42.43            27.96         87.88            41.68          1.03             0.08          80.97          NaN          NaN
+    P1 inter-patient DS1->DS2 CNN-feat (submitted CNN on A5)   CNN 49661.0     51.75              40.36     27.12         52.13         22.69             4.15         66.95            20.48         19.67             1.84          64.40         2.59         1.42
+    P1 inter-patient DS1->DS2       CNN-raw (denoised beats)   CNN 49661.0     71.32              51.33     42.25         72.75         10.66             4.82         91.16            67.58         30.76             1.60          75.78         5.91         2.48
+    P1 inter-patient DS1->DS2                   CNN-raw + RR   CNN 49661.0     76.01              51.92     47.08         77.82         20.79            15.82         89.50            81.13         19.59             1.01          76.41         2.60         1.28
+P0 intra-patient random 80:20   A4 + cumulants + bicoherence    DT 20126.0     94.65              84.30     76.53         95.85         68.17            44.85         91.30            83.33         81.88            57.71          90.94          NaN          NaN
+P0 intra-patient random 80:20   A4 + cumulants + bicoherence    RF 20126.0     97.83              83.01     87.23         99.43         58.99            83.67         94.86            96.66         78.75            92.65          99.09          NaN          NaN
+P0 intra-patient random 80:20   A4 + cumulants + bicoherence    NB 20126.0     50.19              58.14     34.95         47.93         71.76             5.11         71.61            46.55         41.25             5.63          82.28          NaN          NaN
+P0 intra-patient random 80:20   A4 + cumulants + bicoherence   SVM 20126.0     91.96              90.06     76.68         91.91         86.87            28.23         95.22            85.30         86.25            72.25          98.28          NaN          NaN
+P0 intra-patient random 80:20 CNN-feat (submitted CNN on A5)   CNN 20126.0     88.20              88.04     67.83         87.94         83.81            23.48         93.34            72.54         87.08            46.15          97.60         2.93         4.20
+P0 intra-patient random 80:20       CNN-raw (denoised beats)   CNN 20126.0     93.97              93.07     79.44         93.85         90.23            36.54         97.36            88.33         90.83            66.90          99.04         1.36         2.10
+P0 intra-patient random 80:20                   CNN-raw + RR   CNN 20126.0     96.35              95.03     82.53         96.47         94.60            54.50         95.91            95.00         93.12            54.67          99.48         1.76         5.41

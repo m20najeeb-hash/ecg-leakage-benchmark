@@ -1,0 +1,9 @@
+pipeline,model,acc_mean_%,acc_sd_%
+submitted (RECORD kept),DT,98.28,0.71
+submitted (RECORD kept),RF,99.32,0.3
+submitted (RECORD kept),NB,98.49,0.61
+submitted (RECORD kept),SVM,99.39,0.45
+RECORD removed,DT,92.26,1.5
+RECORD removed,RF,96.28,0.71
+RECORD removed,NB,84.11,2.03
+RECORD removed,SVM,95.15,0.63

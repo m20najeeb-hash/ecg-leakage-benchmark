@@ -1,0 +1,33 @@
+features,model,cv_macro_f1
+C3 RR + RRnorm + morphology,SVM C=10 gamma=scale,0.5510931432952648
+C3 RR + RRnorm + morphology,SVM C=10 gamma=0.01,0.5489560413943967
+C4 A4 + RR + RRnorm + morphology,HGB lr=0.1 depth=6,0.5417587646664491
+C3 RR + RRnorm + morphology,SVM C=1 gamma=scale,0.5344458265068323
+C3 RR + RRnorm + morphology,HGB lr=0.1 depth=6,0.5323327888465867
+C4 A4 + RR + RRnorm + morphology,HGB lr=0.05 depth=None,0.5265980288971834
+C4 A4 + RR + RRnorm + morphology,SVM C=10 gamma=0.01,0.5257737313013587
+C3 RR + RRnorm + morphology,SVM C=1 gamma=0.01,0.5207991081811837
+C3 RR + RRnorm + morphology,HGB lr=0.05 depth=None,0.5167892605517822
+C4 A4 + RR + RRnorm + morphology,SVM C=1 gamma=0.01,0.5072118606874382
+C4 A4 + RR + RRnorm + morphology,SVM C=10 gamma=scale,0.5001816355382351
+C3 RR + RRnorm + morphology,RF leaf=10,0.49878486893442486
+C4 A4 + RR + RRnorm + morphology,SVM C=1 gamma=scale,0.4982749860221606
+C4 A4 + RR + RRnorm + morphology,RF leaf=10,0.49687899189596174
+C3 RR + RRnorm + morphology,RF leaf=2,0.47169991039358317
+C2 A4 + RR + RRnorm,RF leaf=10,0.46685798771551723
+C4 A4 + RR + RRnorm + morphology,RF leaf=2,0.45914606806559144
+C2 A4 + RR + RRnorm,HGB lr=0.05 depth=None,0.45883277288125707
+C2 A4 + RR + RRnorm,HGB lr=0.1 depth=6,0.4421015944734327
+C1 A4 + RR (= A6),HGB lr=0.1 depth=6,0.4291641022540008
+C1 A4 + RR (= A6),RF leaf=10,0.4248358752876874
+C1 A4 + RR (= A6),RF leaf=2,0.42077908915626727
+C2 A4 + RR + RRnorm,SVM C=1 gamma=0.01,0.42018259917685397
+C1 A4 + RR (= A6),SVM C=1 gamma=0.01,0.417436252134036
+C1 A4 + RR (= A6),HGB lr=0.05 depth=None,0.4122917760016952
+C2 A4 + RR + RRnorm,RF leaf=2,0.4112877673636932
+C2 A4 + RR + RRnorm,SVM C=1 gamma=scale,0.4103473112085717
+C2 A4 + RR + RRnorm,SVM C=10 gamma=0.01,0.4066001378446378
+C1 A4 + RR (= A6),SVM C=10 gamma=0.01,0.3931189807316335
+C1 A4 + RR (= A6),SVM C=1 gamma=scale,0.39232044223484114
+C2 A4 + RR + RRnorm,SVM C=10 gamma=scale,0.3844552932138548
+C1 A4 + RR (= A6),SVM C=10 gamma=scale,0.3759821132582936

@@ -1,0 +1,19 @@
+table,split,n_test,model,reported_acc,nearest_achievable,achievable(+-0.01)
+Table3 numeric,60:40,480,DT,97.29,97.29,True
+Table3 numeric,60:40,480,RF,98.95,98.96,True
+Table3 numeric,60:40,480,SVM,99.16,99.17,True
+Table3 numeric,60:40,480,NB,98.54,98.54,True
+Table3 numeric,60:40,480,CNN,99.63,99.58,False
+Table3 numeric,70:30,360,DT,98.88,98.89,True
+Table3 numeric,70:30,360,RF,98.88,98.89,True
+Table3 numeric,70:30,360,SVM,99.72,99.72,True
+Table3 numeric,70:30,360,NB,98.88,98.89,True
+Table3 numeric,70:30,360,CNN,99.75,99.72,False
+Table3 numeric,80:20,240,DT,97.08,97.08,True
+Table3 numeric,80:20,240,RF,99.58,99.58,True
+Table3 numeric,80:20,240,SVM,99.58,99.58,True
+Table3 numeric,80:20,240,NB,99.16,99.17,True
+Table3 numeric,80:20,240,CNN,99.81,100.0,False
+Table4 MIT-BIH,60:40,1078,CNN,99.63,99.63,True
+Table4 MIT-BIH,70:30,808,CNN,99.75,99.75,True
+Table4 MIT-BIH,80:20,539,CNN,99.81,99.81,True

@@ -1,0 +1,10 @@
+# Versions used for the results in the paper (Python 3.12.4, Windows 11, CPU only).
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+scikit-learn==1.10.0
+PyWavelets==1.10.0
+matplotlib==3.11.2
+# CPU build of PyTorch, used for the CNNs. Install it with:
+#   pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0

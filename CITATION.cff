@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Leakage-controlled evaluation of machine-learning and 1-D CNN classifiers for ECG classification: code and results"
+type: software
+version: 1.0.0
+date-released: 2026-12-17
+license: MIT
+authors:
+  - family-names: Amilo
+    given-names: David
+  - family-names: Aalhasan
+    given-names: Mohammed Najeeb
+  - family-names: Ibrahim
+    given-names: Abdullahi Umar
+  - family-names: Tackie
+    given-names: Samuel Nii
+  - family-names: Hafez
+    given-names: Mohamed
+keywords:
+  - ECG classification
+  - inter-patient evaluation
+  - data leakage
+  - wavelet transform
+  - convolutional neural network
+  - MIT-BIH Arrhythmia Database

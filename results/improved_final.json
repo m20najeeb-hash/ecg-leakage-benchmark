@@ -1,0 +1,108 @@
+{
+  "selected_features": "C3 RR + RRnorm + morphology",
+  "selected_model": "SVM C=10 gamma=scale",
+  "ds1_cv_macro_f1": 0.5510931432952648,
+  "class_weights": [
+    1.0,
+    8.0,
+    1.0,
+    4.0
+  ],
+  "ds1_cv_macro_f1_weighted": 0.5779318441925925,
+  "ds2": {
+    "unweighted": {
+      "n_test": 49661,
+      "n_correct": 46188,
+      "accuracy": 0.9300658464388555,
+      "balanced_accuracy": 0.537226362238866,
+      "macro_precision": 0.5206298640429907,
+      "macro_recall": 0.537226362238866,
+      "macro_f1": 0.5224278839542814,
+      "N_support": 44218,
+      "N_recall(Se)": 0.9655796282057081,
+      "N_precision(+P)": 0.9632487309644671,
+      "N_specificity": 0.7007165166268602,
+      "N_f1": 0.9644127711959162,
+      "S_support": 1836,
+      "S_recall(Se)": 0.22930283224400871,
+      "S_precision(+P)": 0.36137339055793993,
+      "S_specificity": 0.9844432828018819,
+      "S_f1": 0.28057314228590474,
+      "V_support": 3219,
+      "V_recall(Se)": 0.9540229885057471,
+      "V_precision(+P)": 0.7578973346495558,
+      "V_specificity": 0.978876878687395,
+      "V_f1": 0.8447256223353047,
+      "F_support": 388,
+      "F_recall(Se)": 0.0,
+      "F_precision(+P)": 0.0,
+      "F_specificity": 0.997584884216508,
+      "F_f1": 0.0,
+      "macro_auc_ovr": 0.8843636208441013
+    },
+    "class-weighted": {
+      "n_test": 49661,
+      "n_correct": 44649,
+      "accuracy": 0.8990757334729466,
+      "balanced_accuracy": 0.5496526413937308,
+      "macro_precision": 0.49397414237468396,
+      "macro_recall": 0.5496526413937308,
+      "macro_f1": 0.5175194442042308,
+      "N_support": 44218,
+      "N_recall(Se)": 0.9285811208105297,
+      "N_precision(+P)": 0.966686286050618,
+      "N_specificity": 0.7400330699981628,
+      "N_f1": 0.9472506430738353,
+      "S_support": 1836,
+      "S_recall(Se)": 0.33986928104575165,
+      "S_precision(+P)": 0.23690205011389523,
+      "S_specificity": 0.9579717720857293,
+      "S_f1": 0.27919463087248325,
+      "V_support": 3219,
+      "V_recall(Se)": 0.9198508853681268,
+      "V_precision(+P)": 0.766502718094745,
+      "V_specificity": 0.9805779251539555,
+      "V_f1": 0.8362044620163797,
+      "F_support": 388,
+      "F_recall(Se)": 0.010309278350515464,
+      "F_precision(+P)": 0.005805515239477504,
+      "F_specificity": 0.986097862926958,
+      "F_f1": 0.007428040854224699,
+      "macro_auc_ovr": NaN
+    }
+  },
+  "folds": [
+    [
+      114,
+      118,
+      207,
+      208,
+      215
+    ],
+    [
+      106,
+      115,
+      201,
+      205,
+      230
+    ],
+    [
+      101,
+      112,
+      124,
+      203
+    ],
+    [
+      108,
+      116,
+      119,
+      209
+    ],
+    [
+      109,
+      122,
+      220,
+      223
+    ]
+  ]
+}
